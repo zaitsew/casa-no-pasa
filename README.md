@@ -152,6 +152,22 @@ sequenceDiagram
 
 </details>
 
+<details>
+<summary>❄</summary>
+
+```text
+24 Dec, 23:44 · new flat
+  where    North Pole, top floor, no lift, no stairs
+  fit      0.24
+  flags    seasonal contract (one night)
+           landlord shows it from the roof only
+  reply    ready in three languages, not sent
+```
+
+Someone had already answered first. By chimney.
+
+</details>
+
 <sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
 
 <!-- teyla:reviewed 2026-11-13 -->
