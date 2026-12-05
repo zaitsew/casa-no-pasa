@@ -152,19 +152,15 @@ sequenceDiagram
 
 </details>
 
-<details>
-<summary>❄</summary>
+<details><summary>❄</summary>
 
-```text
-24 Dec, 23:44 · new flat
+<img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 23:44 · new flat
   where    North Pole, top floor, no lift, no stairs
   fit      0.24
   flags    seasonal contract (one night)
            landlord shows it from the roof only
   reply    ready in three languages, not sent
-```
-
-Someone had already answered first. By chimney.
+Someone had already answered first. By chimney.">
 
 </details>
 
