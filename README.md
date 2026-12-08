@@ -133,25 +133,6 @@ npm run build:mx && MX_PORT=2525 CASANOPASA_APP_URL=http://localhost:3000 CASANO
 
 Apache-2.0, see [`LICENSE`](LICENSE).
 
-<details>
-<summary>⌂</summary>
-
-```mermaid
-sequenceDiagram
-  participant P as Portal alert
-  participant H as 🐇 You + Casa No Pasa
-  participant R as 63 other renters
-  participant A as Agency
-  P->>H: 09:00:00 new flat in Gràcia
-  P->>R: 09:00:00 new flat in Gràcia
-  H->>A: 09:00:41 reply in Spanish, tenant file link
-  A-->>H: Visit Tuesday 18:30?
-  R->>A: 09:14 Hi, is it still available?
-  A-->>R: Visits are full.
-```
-
-</details>
-
 <details><summary>❄</summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 23:44 · new flat
