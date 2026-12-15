@@ -147,4 +147,13 @@ Apache-2.0, see [`LICENSE`](LICENSE).
   reply    ready in three languages, not sent
 Someone had already answered first. By chimney.">
 
+---
+
+<p align="center">
+  <a href="https://zaitsew.com"><img src=".github/made-by.svg" width="100%" alt="Designed and built by Ivan Zaitsew, founder of Fabrique Futur"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/zaitsew">github.com/zaitsew</a> · <a href="https://zaitsew.com">zaitsew.com</a> · <a href="https://fafutur.com">fafutur.com</a>
+</p>
+
 <!-- teyla:reviewed 2026-11-13 -->
