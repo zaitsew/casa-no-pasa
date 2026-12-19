@@ -1,0 +1,32 @@
+name: Report a bug
+description: Something in casa-no-pasa does not work as documented.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not paste keys, tokens or personal data.
+        To report a security vulnerability, use the private link on the issue chooser instead.
+  - type: input
+    id: where
+    attributes:
+      label: Command or screen
+      description: The bot command or the web page where it happened.
+      placeholder: "/profile"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The shortest steps that show it.
+    validations:
+      required: false
