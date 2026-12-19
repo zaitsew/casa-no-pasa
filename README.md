@@ -129,6 +129,16 @@ npm run build:mx && MX_PORT=2525 CASANOPASA_APP_URL=http://localhost:3000 CASANO
 | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Modules and data flow |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to contribute |
 
+## Privacy
+
+Casa No Pasa stores the renter's profile, filters, shared listings, encrypted documents and Telegram user id on one EU-region server. Model calls carry the listing text or screenshot and the profile facts needed for a reply; documents are never sent to a model. Send `/delete` to the bot to remove the profile, filters, listings, events, documents, dossier grants and alert-email address.
+
+Details: [docs/PRIVACY.md](docs/PRIVACY.md), a draft while the bot is invite-only.
+
+## Contributing and security
+
+Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). To report a vulnerability privately, see [SECURITY.md](SECURITY.md).
+
 ## Licence
 
 Apache-2.0, see [`LICENSE`](LICENSE).
