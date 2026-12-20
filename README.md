@@ -144,7 +144,7 @@ Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.m
 Apache-2.0, see [`LICENSE`](LICENSE).
 
 <details>
-<summary>🎄 <b>23:44. Top floor, no lift, no stairs</b></summary>
+<summary>🎄 <b>Happy Christmas</b></summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 23:44 · new flat
   where    North Pole, top floor, no lift, no stairs
