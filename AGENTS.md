@@ -7,7 +7,7 @@ Casa No Pasa helps Barcelona renters reply first and well to new flat listings. 
 
 ```
 ./check.sh          # prints what is missing, then type check and tests
-./check.sh usage    # key=value counters from the SQLite store
+./check.sh usage    # key=value counters: the local SQLite file, else the live store (read-only over ssh), else usage_probe=unreachable
 ```
 
 ## Conventions

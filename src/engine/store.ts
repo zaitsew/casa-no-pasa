@@ -217,13 +217,18 @@ export interface StoreOptions {
    * The check and the write run in one synchronous step on the single connection, so nothing interleaves.
    */
   strictUsers?: boolean;
+  /**
+   * An already open connection to use instead of opening `path`: no directory is made, no pragma set and no
+   * migration run. Only the usage probe passes one (scripts/usage.ts: a read-only stand-in for the live store).
+   */
+  db?: DatabaseSync;
 }
 
 export function openStore(path: string = dbPath(), options: StoreOptions = {}): Store {
-  if (path !== ":memory:") mkdirSync(dirname(path), { recursive: true });
-  const db = new DatabaseSync(path);
-  db.exec("PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON;");
-  const version = (db.prepare("PRAGMA user_version").get() as { user_version: number }).user_version;
+  if (!options.db && path !== ":memory:") mkdirSync(dirname(path), { recursive: true });
+  const db = options.db ?? new DatabaseSync(path);
+  if (!options.db) db.exec("PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON;");
+  const version = options.db ? MIGRATIONS.length : (db.prepare("PRAGMA user_version").get() as { user_version: number }).user_version;
   for (let v = version; v < MIGRATIONS.length; v++) {
     db.exec("BEGIN");
     try {
